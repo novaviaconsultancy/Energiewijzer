@@ -1,13 +1,13 @@
 {
  "versie": 1,
- "gegenereerd": "2026-12-21T13:20:58Z",
+ "gegenereerd": "2026-12-22T12:52:18Z",
  "bronnen": {
   "cbs": {
    "naam": "CBS StatLine 85592NED",
    "url": "https://opendata.cbs.nl/ODataApi/OData/85592NED",
    "rijen": 59,
    "laatste_periode": "2026-11",
-   "bijgewerkt": "2026-12-21T13:20:49Z",
+   "bijgewerkt": "2026-12-22T12:52:11Z",
    "schema": "maandelijks, rond de 2e donderdag",
    "status": "ok",
    "melding": null
@@ -17,7 +17,7 @@
    "url": "data/manual/ttf_termijn.json",
    "rijen": 10,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:34Z",
+   "bijgewerkt": "2026-12-22T12:51:54Z",
    "schema": "bij grote marktbewegingen",
    "status": "ok",
    "melding": null
@@ -27,7 +27,7 @@
    "url": "data/manual/acm_mediaan_gas.json",
    "rijen": 15,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:34Z",
+   "bijgewerkt": "2026-12-22T12:51:54Z",
    "schema": "maandelijks, rond het midden van de maand",
    "status": "ok",
    "melding": null
@@ -37,7 +37,7 @@
    "url": "data/manual/nieuws.json",
    "rijen": 9,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:34Z",
+   "bijgewerkt": "2026-12-22T12:51:54Z",
    "schema": "wekelijks",
    "status": "ok",
    "melding": null
@@ -47,7 +47,7 @@
    "url": "data/manual/belasting.json",
    "rijen": 1,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:34Z",
+   "bijgewerkt": "2026-12-22T12:51:54Z",
    "schema": "jaarlijks, na stemming Eerste Kamer",
    "status": "ok",
    "melding": null
@@ -55,9 +55,9 @@
   "ttf_dag": {
    "naam": "TTF front-month slotkoers (Yahoo Finance TTF=F)",
    "url": "https://finance.yahoo.com/quote/TTF%3DF",
-   "rijen": 275,
-   "laatste_periode": "2026-12-21",
-   "bijgewerkt": "2026-12-21T13:20:49Z",
+   "rijen": 276,
+   "laatste_periode": "2026-12-22",
+   "bijgewerkt": "2026-12-22T12:52:12Z",
    "schema": "dagelijks op werkdagen",
    "status": "ok",
    "melding": null
@@ -66,8 +66,8 @@
    "naam": "Gasprijs per dag (EnergyZero, day-ahead)",
    "url": "https://www.energyzero.nl",
    "rijen": 60,
-   "laatste_periode": "2026-12-21",
-   "bijgewerkt": "2026-12-21T13:20:58Z",
+   "laatste_periode": "2026-12-22",
+   "bijgewerkt": "2026-12-22T12:52:18Z",
    "schema": "dagelijks, nieuwe prijs vanaf 06:00",
    "status": "ok",
    "melding": null
@@ -77,7 +77,7 @@
    "url": "https://github.com/zhinees/energieprijzen-nl",
    "rijen": 20,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:58Z",
+   "bijgewerkt": "2026-12-22T12:52:18Z",
    "schema": "wekelijks + 1e en 2e van de maand",
    "status": "ok",
    "melding": null
@@ -87,7 +87,7 @@
    "url": "data/manual/maatregelen.json",
    "rijen": 1,
    "laatste_periode": null,
-   "bijgewerkt": "2026-12-21T13:20:34Z",
+   "bijgewerkt": "2026-12-22T12:51:54Z",
    "schema": "per kwartaal en bij nieuwe subsidieregels",
    "status": "ok",
    "melding": null
@@ -3084,17 +3084,17 @@
   },
   {
    "datum": "2026-12-21",
-   "slot": 66.4
+   "slot": 68.42
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": 70.24
   }
  ],
  "gas_markt_dag": [
   {
-   "datum": "2026-10-23",
-   "markt_excl": 0.87407
-  },
-  {
    "datum": "2026-10-24",
-   "markt_excl": 0.89544
+   "markt_excl": 0.90783
   },
   {
    "datum": "2026-10-25",
@@ -3102,27 +3102,27 @@
   },
   {
    "datum": "2026-10-26",
-   "markt_excl": 0.90888
+   "markt_excl": 0.90993
   },
   {
    "datum": "2026-10-27",
-   "markt_excl": 0.9326
+   "markt_excl": 0.95528
   },
   {
    "datum": "2026-10-28",
-   "markt_excl": 0.95291
+   "markt_excl": 0.95055
   },
   {
    "datum": "2026-10-29",
-   "markt_excl": 0.9752
+   "markt_excl": 0.99984
   },
   {
    "datum": "2026-10-30",
-   "markt_excl": 0.98692
+   "markt_excl": 0.974
   },
   {
    "datum": "2026-10-31",
-   "markt_excl": 1.00082
+   "markt_excl": 1.02764
   },
   {
    "datum": "2026-11-01",
@@ -3130,27 +3130,27 @@
   },
   {
    "datum": "2026-11-02",
-   "markt_excl": 1.0277
+   "markt_excl": 1.02777
   },
   {
    "datum": "2026-11-03",
-   "markt_excl": 0.97633
+   "markt_excl": 0.9249
   },
   {
    "datum": "2026-11-04",
-   "markt_excl": 0.91365
+   "markt_excl": 0.9024
   },
   {
    "datum": "2026-11-05",
-   "markt_excl": 0.88108
+   "markt_excl": 0.85975
   },
   {
    "datum": "2026-11-06",
-   "markt_excl": 0.87067
+   "markt_excl": 0.88159
   },
   {
    "datum": "2026-11-07",
-   "markt_excl": 0.86279
+   "markt_excl": 0.84398
   },
   {
    "datum": "2026-11-08",
@@ -3158,27 +3158,27 @@
   },
   {
    "datum": "2026-11-09",
-   "markt_excl": 0.8444
+   "markt_excl": 0.84481
   },
   {
    "datum": "2026-11-10",
-   "markt_excl": 0.82579
+   "markt_excl": 0.80676
   },
   {
    "datum": "2026-11-11",
-   "markt_excl": 0.82275
+   "markt_excl": 0.83875
   },
   {
    "datum": "2026-11-12",
-   "markt_excl": 0.8416
+   "markt_excl": 0.84446
   },
   {
    "datum": "2026-11-13",
-   "markt_excl": 0.87396
+   "markt_excl": 0.90347
   },
   {
    "datum": "2026-11-14",
-   "markt_excl": 0.89436
+   "markt_excl": 0.88526
   },
   {
    "datum": "2026-11-15",
@@ -3186,27 +3186,27 @@
   },
   {
    "datum": "2026-11-16",
-   "markt_excl": 0.8849
+   "markt_excl": 0.88454
   },
   {
    "datum": "2026-11-17",
-   "markt_excl": 0.85164
+   "markt_excl": 0.81873
   },
   {
    "datum": "2026-11-18",
-   "markt_excl": 0.82094
+   "markt_excl": 0.82315
   },
   {
    "datum": "2026-11-19",
-   "markt_excl": 0.80599
+   "markt_excl": 0.78882
   },
   {
    "datum": "2026-11-20",
-   "markt_excl": 0.81055
+   "markt_excl": 0.83228
   },
   {
    "datum": "2026-11-21",
-   "markt_excl": 0.84693
+   "markt_excl": 0.86158
   },
   {
    "datum": "2026-11-22",
@@ -3214,27 +3214,27 @@
   },
   {
    "datum": "2026-11-23",
-   "markt_excl": 0.86371
+   "markt_excl": 0.86584
   },
   {
    "datum": "2026-11-24",
-   "markt_excl": 0.87729
+   "markt_excl": 0.88874
   },
   {
    "datum": "2026-11-25",
-   "markt_excl": 0.89713
+   "markt_excl": 0.90552
   },
   {
    "datum": "2026-11-26",
-   "markt_excl": 0.88157
+   "markt_excl": 0.85761
   },
   {
    "datum": "2026-11-27",
-   "markt_excl": 0.86099
+   "markt_excl": 0.86437
   },
   {
    "datum": "2026-11-28",
-   "markt_excl": 0.84608
+   "markt_excl": 0.82779
   },
   {
    "datum": "2026-11-29",
@@ -3242,27 +3242,27 @@
   },
   {
    "datum": "2026-11-30",
-   "markt_excl": 0.82748
+   "markt_excl": 0.82716
   },
   {
    "datum": "2026-12-01",
-   "markt_excl": 0.83184
+   "markt_excl": 0.83652
   },
   {
    "datum": "2026-12-02",
-   "markt_excl": 0.82768
+   "markt_excl": 0.81884
   },
   {
    "datum": "2026-12-03",
-   "markt_excl": 0.8415
+   "markt_excl": 0.86417
   },
   {
    "datum": "2026-12-04",
-   "markt_excl": 0.83754
+   "markt_excl": 0.81091
   },
   {
    "datum": "2026-12-05",
-   "markt_excl": 0.80124
+   "markt_excl": 0.79156
   },
   {
    "datum": "2026-12-06",
@@ -3270,27 +3270,27 @@
   },
   {
    "datum": "2026-12-07",
-   "markt_excl": 0.79236
+   "markt_excl": 0.79315
   },
   {
    "datum": "2026-12-08",
-   "markt_excl": 0.77057
+   "markt_excl": 0.74799
   },
   {
    "datum": "2026-12-09",
-   "markt_excl": 0.75927
+   "markt_excl": 0.77055
   },
   {
    "datum": "2026-12-10",
-   "markt_excl": 0.75725
+   "markt_excl": 0.74395
   },
   {
    "datum": "2026-12-11",
-   "markt_excl": 0.75302
+   "markt_excl": 0.76209
   },
   {
    "datum": "2026-12-12",
-   "markt_excl": 0.74048
+   "markt_excl": 0.71886
   },
   {
    "datum": "2026-12-13",
@@ -3298,27 +3298,27 @@
   },
   {
    "datum": "2026-12-14",
-   "markt_excl": 0.7204
+   "markt_excl": 0.72193
   },
   {
    "datum": "2026-12-15",
-   "markt_excl": 0.70084
+   "markt_excl": 0.67974
   },
   {
    "datum": "2026-12-16",
-   "markt_excl": 0.68297
+   "markt_excl": 0.68621
   },
   {
    "datum": "2026-12-17",
-   "markt_excl": 0.66943
+   "markt_excl": 0.65265
   },
   {
    "datum": "2026-12-18",
-   "markt_excl": 0.66442
+   "markt_excl": 0.67618
   },
   {
    "datum": "2026-12-19",
-   "markt_excl": 0.68161
+   "markt_excl": 0.68704
   },
   {
    "datum": "2026-12-20",
@@ -3326,7 +3326,11 @@
   },
   {
    "datum": "2026-12-21",
-   "markt_excl": 0.68939
+   "markt_excl": 0.69174
+  },
+  {
+   "datum": "2026-12-22",
+   "markt_excl": 0.66384
   }
  ],
  "dyn_leveranciers": [
@@ -3336,8 +3340,8 @@
    "vast_per_maand_incl": 9.75,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://www.anwb.nl/energie",
-   "prijs_vandaag_incl": 1.6378,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6068,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Budget Thuis (Budget Energie)",
@@ -3345,8 +3349,8 @@
    "vast_per_maand_incl": 6.99,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://www.budgetthuis.nl",
-   "prijs_vandaag_incl": 1.635,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.604,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Eneco",
@@ -3354,8 +3358,8 @@
    "vast_per_maand_incl": 7.0,
    "gecontroleerd": "2026-09-26T00:00:00Z",
    "website": "https://www.eneco.nl",
-   "prijs_vandaag_incl": 1.6657,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6348,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Energiedirect",
@@ -3363,8 +3367,8 @@
    "vast_per_maand_incl": 5.49,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.energiedirect.nl",
-   "prijs_vandaag_incl": 1.636,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.605,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Energiek",
@@ -3372,8 +3376,8 @@
    "vast_per_maand_incl": 5.9895,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.energiek.nl",
-   "prijs_vandaag_incl": 1.621,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.59,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "EnergyZero",
@@ -3381,8 +3385,8 @@
    "vast_per_maand_incl": 7.5001,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.energyzero.nl",
-   "prijs_vandaag_incl": 1.6359,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.605,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Essent",
@@ -3390,8 +3394,8 @@
    "vast_per_maand_incl": 5.99,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.essent.nl",
-   "prijs_vandaag_incl": 1.6397,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6088,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Frank Energie",
@@ -3399,8 +3403,8 @@
    "vast_per_maand_incl": 7.0,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://www.frankenergie.nl",
-   "prijs_vandaag_incl": 1.659,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6281,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Greenchoice",
@@ -3408,8 +3412,8 @@
    "vast_per_maand_incl": 7.4999,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.greenchoice.nl",
-   "prijs_vandaag_incl": 1.6359,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.605,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Live Energy",
@@ -3417,8 +3421,8 @@
    "vast_per_maand_incl": 6.05,
    "gecontroleerd": "2026-09-24T00:00:00Z",
    "website": "https://www.liveenergy.nl",
-   "prijs_vandaag_incl": 1.6457,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6147,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "NextEnergy",
@@ -3426,8 +3430,8 @@
    "vast_per_maand_incl": 7.99,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://www.nextenergy.nl",
-   "prijs_vandaag_incl": 1.64,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.609,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "OM | nieuwe energie",
@@ -3435,8 +3439,8 @@
    "vast_per_maand_incl": 8.5708,
    "gecontroleerd": "2026-09-30T00:00:00Z",
    "website": "https://www.samenom.nl",
-   "prijs_vandaag_incl": 1.641,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.61,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Powerpeers",
@@ -3444,8 +3448,8 @@
    "vast_per_maand_incl": 6.25,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://powerpeers.nl",
-   "prijs_vandaag_incl": 1.6431,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6121,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Pure Energie",
@@ -3453,8 +3457,8 @@
    "vast_per_maand_incl": 6.05,
    "gecontroleerd": "2026-09-24T00:00:00Z",
    "website": "https://pure-energie.nl",
-   "prijs_vandaag_incl": 1.66,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.629,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Tibber",
@@ -3462,8 +3466,8 @@
    "vast_per_maand_incl": 5.99,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://tibber.com/nl",
-   "prijs_vandaag_incl": 1.6493,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6184,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Vandebron",
@@ -3471,8 +3475,8 @@
    "vast_per_maand_incl": 6.9952,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://vandebron.nl",
-   "prijs_vandaag_incl": 1.653,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6221,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Vattenfall (FlexPrijs)",
@@ -3480,8 +3484,8 @@
    "vast_per_maand_incl": 5.99,
    "gecontroleerd": "2026-12-21T11:54:14.601Z",
    "website": "https://www.vattenfall.nl",
-   "prijs_vandaag_incl": 1.636,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.605,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Zonneplan",
@@ -3489,8 +3493,8 @@
    "vast_per_maand_incl": 6.25,
    "gecontroleerd": "2026-09-24T00:00:00Z",
    "website": "https://www.zonneplan.nl",
-   "prijs_vandaag_incl": 1.641,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.61,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "Zonopnaam Energie",
@@ -3498,8 +3502,8 @@
    "vast_per_maand_incl": 7.5008,
    "gecontroleerd": "2026-12-14T20:58:30.520Z",
    "website": "https://www.zonopnaam.nl",
-   "prijs_vandaag_incl": 1.6408,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6099,
+   "prijs_datum": "2026-12-22"
   },
   {
    "naam": "easyEnergy",
@@ -3507,8 +3511,8 @@
    "vast_per_maand_incl": 7.0,
    "gecontroleerd": "2026-09-29T00:00:00Z",
    "website": "https://www.easyenergy.com",
-   "prijs_vandaag_incl": 1.6908,
-   "prijs_datum": "2026-12-21"
+   "prijs_vandaag_incl": 1.6598,
+   "prijs_datum": "2026-12-22"
   }
  ],
  "ttf_maand": [
@@ -3750,7 +3754,7 @@
   },
   {
    "maand": "2026-12",
-   "ttf": 75.506,
+   "ttf": 75.303,
    "bron": "gemiddelde dagkoers"
   }
  ],
@@ -4380,6 +4384,16 @@
   }
  },
  "wijzigingslog": [
+  {
+   "tijd": "2026-12-22T12:52:18Z",
+   "bron": "gas_markt_dag",
+   "tekst": "Gasmarktprijs 2026-12-22: €0.664/m³ excl. btw"
+  },
+  {
+   "tijd": "2026-12-22T12:52:12Z",
+   "bron": "ttf_dag",
+   "tekst": "TTF 2026-12-22: €70.24/MWh"
+  },
   {
    "tijd": "2026-12-21T13:20:58Z",
    "bron": "dyn_leveranciers",
